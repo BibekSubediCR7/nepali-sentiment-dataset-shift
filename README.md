@@ -1,5 +1,7 @@
 # Nepali Sentiment Models on an Unseen Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24757141.svg)](https://doi.org/10.5281/zenodo.24757141)
+
 Code, splits, predictions and result tables for the paper *How Much Do Nepali Sentiment Models Lose on an Unseen Dataset? Evidence from Devanagari Tweets* (Bibek Subedi).
 
 We train fourteen sentiment models (eight classical models on TF-IDF features, TextCNN and BiLSTM on fastText vectors, and four pretrained transformers: NepBERTa, XLM-R, MuRIL and IndicBERTv2) on three human labelled Nepali tweet datasets and test each model on the other two. We also run a blind label check in which four readers label 100 test tweets without seeing the dataset labels.
@@ -44,6 +46,26 @@ python scripts/build_datasets.py
 Then run notebook 02 to remove overlap between datasets, cap nepelec and write the splits, and compare the result with `data/splits/`. Classical models run on a CPU (`scripts/run_classical.py`); the deep models and transformers were run on a GPU (`scripts/run_deep.py`, `scripts/run_transformers.py`, and the `*_gpu.ipynb` notebooks). `scripts/make_tables.py` and `scripts/make_figures.py` rebuild the tables and figures from the saved predictions.
 
 nepelec tweet ids in the source files were rounded by a spreadsheet program, so they do not identify single tweets on the platform; within this repository they identify rows of the source files.
+
+## How to cite
+
+If you use the code, splits or reader labels, please cite this archive:
+
+> Subedi, B. (2026). *BibekSubediCR7/nepali-sentiment-dataset-shift: Initial research release* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24757141
+
+```bibtex
+@software{subedi_2026_nepali_shift,
+  author    = {Subedi, Bibek},
+  title     = {BibekSubediCR7/nepali-sentiment-dataset-shift: Initial research release},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24757141},
+  url       = {https://doi.org/10.5281/zenodo.24757141}
+}
+```
+
+Please also cite the original datasets (Sitaula et al., 2021; Baral et al., 2026; Pokharel, 2024). The citation for the paper will be added here once it has an arXiv identifier.
 
 ## Licence
 
