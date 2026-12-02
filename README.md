@@ -1,6 +1,6 @@
-# Nepali Sentiment Under Dataset Shift
+# Nepali Sentiment Models on a New Dataset
 
-Code, splits, predictions and result tables for the paper *Nepali Sentiment Under Dataset Shift: How Much Do Models Lose on a New Dataset, and Why?* (Bibek Subedi).
+Code, splits, predictions and result tables for the paper *How Much Do Nepali Sentiment Models Lose on a New Dataset? Evidence from Devanagari Tweets* (Bibek Subedi).
 
 We train fourteen sentiment models (eight classical models on TF-IDF features, TextCNN and BiLSTM on fastText vectors, and four pretrained transformers: NepBERTa, XLM-R, MuRIL and IndicBERTv2) on three human labelled Nepali tweet datasets and test each model on the other two. We also run a blind label check in which four readers label 100 test tweets without seeing the dataset labels.
 
