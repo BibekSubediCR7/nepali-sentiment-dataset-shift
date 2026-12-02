@@ -1,0 +1,31 @@
+setting,subset,pairs,contrast,drop_a,drop_b,diff,lo,hi
+two_class,all six pairs,6,transformer minus classical,0.0903,0.1599,-0.0696,-0.0823,-0.0569
+two_class,all six pairs,6,deep minus classical,0.1258,0.1599,-0.0341,-0.0494,-0.0199
+two_class,all six pairs,6,transformer minus deep,0.0903,0.1258,-0.0355,-0.0483,-0.0223
+two_class,nepsee never a target,4,transformer minus classical,0.166,0.2022,-0.0362,-0.0513,-0.0184
+two_class,nepsee never a target,4,deep minus classical,0.1807,0.2022,-0.0215,-0.0423,-0.0004
+two_class,nepsee never a target,4,transformer minus deep,0.166,0.1807,-0.0146,-0.0312,0.0031
+two_class,tested on nepsee,2,transformer minus classical,-0.0611,0.0755,-0.1366,-0.1662,-0.1069
+two_class,tested on nepsee,2,deep minus classical,0.0161,0.0755,-0.0594,-0.0886,-0.0326
+two_class,tested on nepsee,2,transformer minus deep,-0.0611,0.0161,-0.0772,-0.1069,-0.0449
+two_class,tested on nepelec,2,transformer minus classical,0.2209,0.2316,-0.0106,-0.0291,0.0085
+two_class,tested on nepelec,2,deep minus classical,0.2208,0.2316,-0.0108,-0.0344,0.0118
+two_class,tested on nepelec,2,transformer minus deep,0.2209,0.2208,0.0001,-0.0181,0.0191
+two_class,tested on nepcov,2,transformer minus classical,0.1111,0.1728,-0.0617,-0.0786,-0.043
+two_class,tested on nepcov,2,deep minus classical,0.1406,0.1728,-0.0323,-0.0539,-0.0096
+two_class,tested on nepcov,2,transformer minus deep,0.1111,0.1406,-0.0294,-0.0478,-0.0089
+three_class,all six pairs,6,transformer minus classical,0.2703,0.2626,0.0076,-0.0035,0.0198
+three_class,all six pairs,6,deep minus classical,0.2811,0.2626,0.0184,0.0077,0.0287
+three_class,all six pairs,6,transformer minus deep,0.2703,0.2811,-0.0108,-0.023,0.0019
+three_class,nepsee never a target,4,transformer minus classical,0.3379,0.3018,0.0361,0.0201,0.0517
+three_class,nepsee never a target,4,deep minus classical,0.3272,0.3018,0.0254,0.011,0.0402
+three_class,nepsee never a target,4,transformer minus deep,0.3379,0.3272,0.0107,-0.0049,0.027
+three_class,tested on nepsee,2,transformer minus classical,0.1349,0.1843,-0.0494,-0.071,-0.0266
+three_class,tested on nepsee,2,deep minus classical,0.1888,0.1843,0.0045,-0.0127,0.0222
+three_class,tested on nepsee,2,transformer minus deep,0.1349,0.1888,-0.0539,-0.076,-0.0298
+three_class,tested on nepelec,2,transformer minus classical,0.3066,0.2956,0.011,-0.0071,0.0292
+three_class,tested on nepelec,2,deep minus classical,0.3196,0.2956,0.024,0.0084,0.0406
+three_class,tested on nepelec,2,transformer minus deep,0.3066,0.3196,-0.0129,-0.0306,0.0046
+three_class,tested on nepcov,2,transformer minus classical,0.3692,0.308,0.0612,0.044,0.0788
+three_class,tested on nepcov,2,deep minus classical,0.3348,0.308,0.0269,0.0109,0.0426
+three_class,tested on nepcov,2,transformer minus deep,0.3692,0.3348,0.0344,0.0172,0.052

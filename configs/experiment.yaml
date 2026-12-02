@@ -1,0 +1,5 @@
+seeds: [13, 42, 2026]
+split_seed: 42
+equal_size_n: 1523        # NEPSEE two class training size
+nepelec_cap_n: 28555       # nepcov two class size
+nepelec_cap_seed: 42

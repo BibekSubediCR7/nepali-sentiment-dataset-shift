@@ -1,0 +1,16 @@
+dataset,step,rows,negative,neutral,positive
+nepcov,loaded,33474,13593,4860,14982
+nepcov,valid label,33435,13593,4860,14982
+nepcov,no retweets,33435,13593,4860,14982
+nepcov,non empty text,33435,13593,4860,14982
+nepcov,deduplicated,33411,13582,4856,14973
+nepsee,loaded,3189,608,1038,1543
+nepsee,valid label,3189,608,1038,1543
+nepsee,no retweets,3189,608,1038,1543
+nepsee,non empty text,3189,608,1038,1543
+nepsee,deduplicated,3186,608,1038,1540
+nepelec,loaded,88973,30229,5376,52689
+nepelec,valid label,88291,30229,5376,52686
+nepelec,no retweets,88291,30229,5376,52686
+nepelec,non empty text,88290,30229,5375,52686
+nepelec,deduplicated,77892,27250,4665,45977

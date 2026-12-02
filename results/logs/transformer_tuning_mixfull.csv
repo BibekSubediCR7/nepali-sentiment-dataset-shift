@@ -1,0 +1,19 @@
+setting,size,source,model,lr,best_epoch,val_macro_f1,val_by_epoch,fit_seconds
+two_class,full,nepsee+nepelec,nepberta,2e-05,1,0.8762561576354679,"[0.8763, 0.8582, 0.8438, 0.8486, 0.8324]",506.4
+two_class,full,nepsee+nepelec,nepberta,3e-05,2,0.8471399594320487,"[0.8439, 0.8471, 0.8462, 0.8269, 0.8326]",504.0
+two_class,full,nepsee+nepelec,nepberta,5e-05,2,0.8673276553135211,"[0.8515, 0.8673, 0.8439, 0.835, 0.8377]",504.2
+two_class,full,nepcov+nepsee,nepberta,2e-05,1,0.9188106011635424,"[0.9188, 0.9154, 0.9168, 0.9101, 0.8973]",466.3
+two_class,full,nepcov+nepsee,nepberta,3e-05,1,0.920694926957975,"[0.9207, 0.9129, 0.8944, 0.9147, 0.9152]",465.9
+two_class,full,nepcov+nepsee,nepberta,5e-05,3,0.9203043533436477,"[0.9172, 0.9113, 0.9203, 0.916, 0.908]",465.4
+two_class,full,nepcov+nepelec,nepberta,2e-05,3,0.8348948078521701,"[0.8303, 0.8305, 0.8349, 0.8251, 0.8233]",941.9
+two_class,full,nepcov+nepelec,nepberta,3e-05,2,0.83174310522486,"[0.8265, 0.8317, 0.8286, 0.8242, 0.8164]",941.0
+two_class,full,nepcov+nepelec,nepberta,5e-05,2,0.82704377239746,"[0.8203, 0.827, 0.825, 0.8243, 0.8208]",940.8
+two_class,full,nepsee+nepelec,indicbert,2e-05,5,0.8593316829523009,"[0.8532, 0.8454, 0.8488, 0.8504, 0.8593, 0.8512, 0.85]",1149.9
+two_class,full,nepsee+nepelec,indicbert,3e-05,4,0.8582031124000434,"[0.8564, 0.8455, 0.8484, 0.8582, 0.8482, 0.8427]",985.3
+two_class,full,nepsee+nepelec,indicbert,5e-05,3,0.8557716089368368,"[0.8529, 0.8554, 0.8558, 0.8448, 0.8483]",821.6
+two_class,full,nepcov+nepsee,indicbert,2e-05,2,0.9189424659302363,"[0.915, 0.9189, 0.9049, 0.9088, 0.8916]",783.9
+two_class,full,nepcov+nepsee,indicbert,3e-05,1,0.9139455590395047,"[0.9139, 0.905, 0.8947, 0.8922, 0.8855]",781.7
+two_class,full,nepcov+nepsee,indicbert,5e-05,1,0.9088102741715158,"[0.9088, 0.8954, 0.8959, 0.8934, 0.8955]",781.8
+two_class,full,nepcov+nepelec,indicbert,2e-05,2,0.8337736372899271,"[0.8225, 0.8338, 0.827, 0.8274, 0.8208]",1538.9
+two_class,full,nepcov+nepelec,indicbert,3e-05,2,0.830283327128829,"[0.8208, 0.8303, 0.8286, 0.8268, 0.8202]",1537.7
+two_class,full,nepcov+nepelec,indicbert,5e-05,3,0.8310932362633672,"[0.8213, 0.8292, 0.8311, 0.8229, 0.8251]",1537.5

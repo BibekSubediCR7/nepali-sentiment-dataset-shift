@@ -1,0 +1,7 @@
+setting,contrast,diff,lo,hi
+two_class,nepberta minus xlmr,-0.0185,-0.0295,-0.0064
+two_class,nepberta minus muril,-0.0123,-0.024,-0.0003
+two_class,nepberta minus indicbert,-0.0193,-0.0289,-0.0075
+three_class,nepberta minus xlmr,0.0488,0.0357,0.063
+three_class,nepberta minus muril,0.0336,0.02,0.0475
+three_class,nepberta minus indicbert,0.0016,-0.0097,0.0127

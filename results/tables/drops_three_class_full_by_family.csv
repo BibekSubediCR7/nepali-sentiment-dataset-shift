@@ -1,0 +1,7 @@
+source,target,classical,deep
+nepcov,nepelec,0.261,0.235
+nepcov,nepsee,0.19,0.177
+nepelec,nepcov,0.265,0.263
+nepelec,nepsee,0.255,0.243
+nepsee,nepcov,0.38,0.406
+nepsee,nepelec,0.401,0.423

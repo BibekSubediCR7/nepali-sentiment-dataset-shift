@@ -1,0 +1,7 @@
+source,target,classical,deep,transformer
+nepcov,nepelec,0.213,0.238,0.194
+nepcov,nepsee,0.125,0.085,-0.03
+nepelec,nepcov,0.111,0.075,-0.006
+nepelec,nepsee,-0.0,-0.057,-0.126
+nepsee,nepcov,0.208,0.184,0.14
+nepsee,nepelec,0.245,0.226,0.246

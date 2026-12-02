@@ -1,0 +1,9 @@
+group,dataset,opposite,n,rate,lo,hi,no_majority,neutral
+planned three,nepcov,3,50,0.06,0.0206,0.1622,0,4
+planned three,nepelec,11,50,0.22,0.1275,0.3524,0,9
+all four,nepcov,2,50,0.04,0.011,0.1346,8,2
+all four,nepelec,10,50,0.2,0.1124,0.3304,10,4
+three humans,nepcov,3,50,0.06,0.0206,0.1622,1,2
+three humans,nepelec,12,50,0.24,0.143,0.3741,1,7
+without first author,nepcov,4,50,0.08,0.0315,0.1884,2,4
+without first author,nepelec,10,50,0.2,0.1124,0.3304,3,7

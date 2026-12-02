@@ -1,0 +1,9 @@
+setting,size,choice,classical_mean_drop,pairs
+two_class,equal,pooled over datasets (tables),0.1599,48
+two_class,equal,per source only,0.1609,48
+two_class,full,pooled over datasets (tables),0.1503,48
+two_class,full,per source only,0.1626,48
+three_class,equal,pooled over datasets (tables),0.2626,48
+three_class,equal,per source only,0.2646,48
+three_class,full,pooled over datasets (tables),0.2919,48
+three_class,full,per source only,0.2965,48

@@ -1,0 +1,3 @@
+start Sat Nov 28 21:20:57 NST 2026
+three_class full  nepcov+nepelec char xgb  best={'learning_rate': 0.3, 'max_depth': 10, 'min_child_weight': 1} val=0.652 test_in=0.647 (39312s)
+end Sun Nov 29 08:16:20 NST 2026

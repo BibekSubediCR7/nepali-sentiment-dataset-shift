@@ -1,0 +1,4 @@
+dataset,rows,negative,neutral,positive,two_class,train_two_class,in_three_class
+nepcov,33411,13582,4856,14973,28555,22843,True
+nepsee,3186,608,1038,1540,2148,1523,True
+nepelec,30375,10629,1820,17926,28555,22843,True

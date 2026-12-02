@@ -1,0 +1,7 @@
+two_class nepcov+nepsee char: 24366 rows, 85693 features, {'learning_rate': 0.3, 'max_depth': 10, 'min_child_weight': 5}
+hist_cache=None: fitted in 628s
+hist_cache=16: fitted in 635s
+nepcov   max probability difference 0.00e+00, identical predicted labels: True
+nepsee   max probability difference 0.00e+00, identical predicted labels: True
+nepelec  max probability difference 0.00e+00, identical predicted labels: True
+RESULT: same predictions

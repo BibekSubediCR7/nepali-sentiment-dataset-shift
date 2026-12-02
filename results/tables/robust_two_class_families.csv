@@ -1,0 +1,7 @@
+row,models,mean_drop,median_drop,best_model,best_drop,mean_target_gap,drop_lo,drop_hi,gap_lo,gap_hi
+classical,8.0,0.1599,0.157,xgb,0.1383,0.1599,,,,
+deep,2.0,0.1258,0.1258,bilstm,0.1254,0.1258,,,,
+transformer,4.0,0.0903,0.0932,nepberta,0.0778,0.0903,,,,
+transformer minus classical,,-0.0696,,,,-0.0696,-0.0823,-0.0569,-0.0823,-0.0569
+deep minus classical,,-0.0341,,,,-0.0341,-0.0494,-0.0199,-0.0494,-0.0199
+transformer minus deep,,-0.0355,,,,-0.0355,-0.0483,-0.0223,-0.0483,-0.0223

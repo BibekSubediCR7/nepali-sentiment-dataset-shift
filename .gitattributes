@@ -1,0 +1,3 @@
+# keep raw data byte-identical
+data/raw/** -text
+data/splits/** -text

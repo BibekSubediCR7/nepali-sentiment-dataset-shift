@@ -1,0 +1,13 @@
+group,dataset,fleiss_kappa,lo,hi
+planned three,both,0.5392,0.4432,0.6332
+planned three,nepcov,0.5623,0.4328,0.6829
+planned three,nepelec,0.5122,0.3689,0.6454
+all four,both,0.5504,0.4664,0.6378
+all four,nepcov,0.5838,0.4638,0.7016
+all four,nepelec,0.5163,0.3856,0.6292
+three humans,both,0.5653,0.4578,0.6625
+three humans,nepcov,0.6573,0.5117,0.7858
+three humans,nepelec,0.4764,0.3256,0.6221
+without first author,both,0.5349,0.4275,0.6306
+without first author,nepcov,0.5749,0.4273,0.7082
+without first author,nepelec,0.4955,0.3474,0.6368

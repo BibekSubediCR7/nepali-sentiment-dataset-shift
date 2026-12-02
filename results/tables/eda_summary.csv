@@ -1,0 +1,4 @@
+,n_negative,n_neutral,n_positive,positive_share_2class,words_median,words_q1,words_q3,words_share_outliers,vocabulary,type_token_ratio
+nepcov,13582,4856,14973,0.524,16.0,9.0,27.0,0.0,50905.0,0.102
+nepsee,608,1038,1540,0.717,13.0,9.0,19.0,0.05,10550.0,0.31
+nepelec,10629,1820,17926,0.628,16.0,9.0,27.0,0.0,60147.0,0.13

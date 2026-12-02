@@ -1,0 +1,2 @@
+three_class full  nepcov  char xgb  best={'learning_rate': 0.3, 'max_depth': 6, 'min_child_weight': 1} val=0.657 test_in=0.643 (21466s)
+three_class full  nepelec char xgb  best={'learning_rate': 0.3, 'max_depth': 6, 'min_child_weight': 5} val=0.681 test_in=0.664 (15763s)

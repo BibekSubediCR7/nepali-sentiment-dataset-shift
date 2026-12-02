@@ -1,0 +1,50 @@
+# TF-IDF settings and grids for the classical models.
+# 12 settings per model, chosen on the source validation split.
+
+features:
+  word:                       # word 1 to 2 grams
+    analyzer: word
+    ngram_range: [1, 2]
+    token_pattern: '\S+'      # default \w\w+ splits Devanagari words at vowel signs
+    min_df: 2
+    max_features: 100000
+    sublinear_tf: true
+    lowercase: false
+  char:                       # character 2 to 5 grams inside word boundaries
+    analyzer: char_wb
+    ngram_range: [2, 5]
+    min_df: 3
+    max_features: 200000
+    sublinear_tf: true
+    lowercase: false
+
+budget: 12
+
+models:
+  lr:            # Logistic Regression, L2; C is the inverse regularization strength
+    C: [0.03, 0.1, 0.3, 1, 3, 10]
+    class_weight: [null, balanced]
+  svm:           # Linear SVM
+    C: [0.01, 0.03, 0.1, 0.3, 1, 3]
+    class_weight: [null, balanced]
+  mnb:           # Multinomial NB; alpha is the smoothing (zero frequency handling)
+    alpha: [0.03, 0.1, 0.3, 1.0, 3.0, 10.0]
+    fit_prior: [true, false]
+  cnb:           # Complement NB
+    alpha: [0.03, 0.1, 0.3, 1.0, 3.0, 10.0]
+    norm: [false, true]
+  dt:            # Decision Tree
+    max_depth: [20, 60, null]
+    min_samples_leaf: [1, 5]
+    class_weight: [null, balanced]
+  rf:            # Random Forest, 300 trees
+    max_features: [sqrt, log2]
+    min_samples_leaf: [1, 2, 5]
+    class_weight: [null, balanced_subsample]
+  knn:           # KNN on L2 normalized TF-IDF with cosine distance
+    n_neighbors: [3, 5, 9, 15, 25, 51]
+    weights: [uniform, distance]
+  xgb:           # XGBoost, 300 rounds, hist
+    learning_rate: [0.1, 0.3]
+    max_depth: [4, 6, 10]
+    min_child_weight: [1, 5]

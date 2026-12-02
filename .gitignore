@@ -1,0 +1,27 @@
+# Raw and intermediate data are not shared (see data/README.md)
+data/raw/
+data/interim/
+
+# Models and large outputs
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.vec
+*.npy
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

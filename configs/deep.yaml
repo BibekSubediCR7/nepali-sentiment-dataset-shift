@@ -1,0 +1,21 @@
+# TextCNN and BiLSTM on fastText Nepali vectors (cc.ne.300, Grave et al. 2018).
+vectors_url: https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.ne.300.vec.gz
+vectors_dir: checkpoints/fasttext
+max_vectors: 200000         # most frequent fastText words; source training words are added on top
+
+max_words: 64               # longest text is 61 words
+batch_size: 64
+epochs: 10
+patience: 3                 # stop after 3 epochs without a better validation macro-F1
+
+budget: 12
+grid:
+  lr: [5.0e-4, 1.0e-3, 3.0e-3]
+  dropout: [0.3, 0.5]
+  freeze_embeddings: [true, false]
+
+textcnn:
+  kernel_sizes: [3, 4, 5]
+  filters: 100
+bilstm:
+  hidden: 128

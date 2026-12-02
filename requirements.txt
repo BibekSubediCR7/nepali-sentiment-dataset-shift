@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+torch
+transformers
+huggingface_hub
+h5py
+gensim
+matplotlib
+pyyaml
+openpyxl
+pytest
+jupyter
+ipykernel

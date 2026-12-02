@@ -1,0 +1,9 @@
+family,mix,target,models,mix_f1,mean_single,best_single,target_own,mix_minus_mean_single,lo_mean,hi_mean,mix_minus_best_single,lo_best,hi_best
+classical,nepsee+nepelec,nepcov,8,0.4062,0.3403,0.3799,0.6354,0.0659,0.0584,0.0732,0.0263,0.0181,0.0343
+classical,nepcov+nepsee,nepelec,8,0.3453,0.3425,0.3853,0.642,0.0028,-0.0038,0.0089,-0.04,-0.0483,-0.0327
+classical,nepcov+nepelec,nepsee,8,0.418,0.4119,0.4432,0.7068,0.0061,-0.0101,0.0236,-0.0252,-0.0491,-0.0032
+classical,all,all,8,0.3898,0.3649,0.4028,0.6614,0.0249,0.0181,0.0321,-0.013,-0.0232,-0.005
+deep,nepsee+nepelec,nepcov,2,0.4647,0.38,0.4108,0.659,0.0847,0.0746,0.0948,0.0539,0.0437,0.0644
+deep,nepcov+nepsee,nepelec,2,0.426,0.3781,0.4244,0.6742,0.0479,0.0369,0.0595,0.0016,-0.0128,0.0169
+deep,nepcov+nepelec,nepsee,2,0.4277,0.4568,0.482,0.7553,-0.0291,-0.051,-0.0084,-0.0543,-0.0881,-0.0232
+deep,all,all,2,0.4395,0.405,0.4391,0.6962,0.0345,0.0261,0.0426,0.0004,-0.0119,0.0123

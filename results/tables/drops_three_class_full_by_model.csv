@@ -1,0 +1,15 @@
+family,model,in_dataset,mean_drop,min_drop,max_drop,ci_above_0,pairs
+classical,cnb,0.676,0.294,0.183,0.432,6,6
+classical,dt,0.588,0.251,0.112,0.376,6,6
+classical,knn,0.63,0.287,0.243,0.364,6,6
+classical,lr,0.69,0.293,0.22,0.401,6,6
+classical,mnb,0.686,0.305,0.157,0.445,6,6
+classical,rf,0.649,0.323,0.208,0.419,6,6
+classical,svm,0.687,0.29,0.23,0.39,6,6
+classical,xgb,0.67,0.292,0.167,0.405,6,6
+deep,bilstm,0.695,0.285,0.172,0.418,6,6
+deep,textcnn,0.697,0.297,0.182,0.429,6,6
+transformer,indicbert,0.872,0.498,0.482,0.515,2,2
+transformer,muril,0.849,0.453,0.45,0.456,2,2
+transformer,nepberta,0.875,0.462,0.461,0.462,2,2
+transformer,xlmr,0.831,0.441,0.414,0.469,2,2

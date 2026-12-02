@@ -1,0 +1,13 @@
+# Paths relative to the repo root.
+raw:
+  nepcov: data/raw/nepcov/covid19_tweeter_dataset.csv
+  nepsee: data/raw/nepsee/nepsee_sentiment.csv
+  nepelec_labels: data/raw/nepelec/Label
+  nepelec_tweets: data/raw/nepelec/unique_tweets.xlsx
+interim_dir: data/interim
+splits_dir: data/splits
+results_dir: results
+tables_dir: results/tables
+logs_dir: results/logs
+checkpoints_dir: checkpoints
+figures_dir: figures

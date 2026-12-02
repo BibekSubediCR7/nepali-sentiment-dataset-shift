@@ -1,0 +1,24 @@
+# Transformer fine-tuning. Same settings for every model; only the learning rate is tuned.
+models:
+  nepberta: NepBERTa/NepBERTa                   # Nepali news, CC BY-NC-SA 4.0, TF weights only
+  xlmr: FacebookAI/xlm-roberta-base             # 100 languages, MIT
+  muril: google/muril-base-cased                # 17 Indian languages, Apache 2.0
+  indicbert: ai4bharat/IndicBERTv2-MLM-only     # 23 Indic languages, MIT
+
+# Hub commits in use when the models were run (the latest commit of each repo)
+revisions:
+  nepberta: 1b8293fd5ed883081619e9895540c58eb740e7d0
+  xlmr: e73636d4f797dec63c3081bb6ed5c7b0bb3f2089
+  muril: afd9f36c7923d54e97903922ff1b260d091d202f
+  indicbert: 8598f13fe52443bc3fc054fcd665944560145b5c
+  nepberta_pytorch_check: 4d60c83eb713b172ef147a73babbdabc541c497d   # subrace/NepBERTa-pytorch, compared with our conversion
+
+learning_rates: [2.0e-5, 3.0e-5, 5.0e-5]
+epochs: 10                # best epoch picked on the source validation split
+patience: 2               # stop after 2 epochs without a better validation macro-F1
+min_epochs: 5             # but never before epoch 5 (some models predict one class for the first epochs)
+batch_size: 32
+eval_batch_size: 128
+max_len: 128              # longest text is 111 subword tokens (XLM-R)
+weight_decay: 0.01
+warmup_ratio: 0.1
